@@ -1,4 +1,5 @@
 1,90,Java,Hard
+Affan,80,General Knowledge,Medium
 Rafi,20,Java,Easy
 Rafi,10,General Knowledge,Easy
 Rafi,0,Java,Medium
